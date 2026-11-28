@@ -4,7 +4,7 @@
 
 EasyEstate is a digital marketplace for the Indian real estate market. Buyers can search and filter property listings, and sellers can list properties with the help of AI. The app also sends automated email notifications, includes a secure admin panel, and shows a price analytics dashboard built with Chart.js.
 
-> Mini project for BCA (Semester 4), Alva's College (Autonomous), Moodbidri, under the guidance of Mr. Sagar Rai.
+> project for BCA (Semester 4), Alva's College (Autonomous), Moodbidri, under the guidance of Mr. Sagar Rai.
 
 ## Screenshots
 
