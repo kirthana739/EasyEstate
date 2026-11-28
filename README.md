@@ -12,34 +12,34 @@ EasyEstate is a digital marketplace for the Indian real estate market. Buyers ca
 ![Splash screen](01-splash-screen.png)
 
 ### Login page
-![Login page](images/login.png)
+![Login page](02-login-page.png)
 
 ### Property shop
 Search by title or location, and filter by type, bedrooms and price range.
 
-![Property shop](images/shop.png)
+![Property shop](03-property-shop.png)
 
 ### Seller panel with AI
 Sellers list a property in about two minutes, with AI helping to write the description, suggest a fair price and find similar listings.
 
-![Seller panel with AI](images/seller.png)
+![Seller panel with AI](04-seller-panel-ai.png)
 
 ### Analytics dashboard
 Average property price per area. Teal bars show prices above the overall average.
 
-![Analytics dashboard](images/dashboard.png)
+![Analytics dashboard](05-analytics-dashboard.png)
 
 ### Admin panel
-![Admin panel](images/admin.png)
+![Admin panel](06-admin-panel.png)
 
 ### Automated emails
 When a buyer registers interest in a property, they receive a confirmation email with a registration number, the property details, the owner's contact details and the next steps.
 
-![Email confirmation](images/email1.png)
+![Email confirmation](07-email-confirmation.png)
 
-![Email property details](images/email2.png)
+![Email property details](08-email-property-details.png)
 
-![Email owner details](images/email3.png)
+![Email owner details](09-email-owner-details.png)
 
 ## Features
 
