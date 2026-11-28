@@ -9,7 +9,7 @@ EasyEstate is a digital marketplace for the Indian real estate market. Buyers ca
 ## Screenshots
 
 ### Splash screen
-![Splash screen](images/splash.png)
+![Splash screen](01-splash-screen.png)
 
 ### Login page
 ![Login page](images/login.png)
